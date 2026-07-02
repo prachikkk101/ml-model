@@ -1,0 +1,1 @@
+image,label=dataset[6000]

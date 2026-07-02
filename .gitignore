@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.exe
+*.old
+*.zip
+*.pth
+*.pt
+*.ckpt
+*.onnx
+.ipynb_checkpoints/
+.vscode/
+.idea/
